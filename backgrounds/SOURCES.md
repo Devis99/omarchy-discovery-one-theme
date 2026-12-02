@@ -17,15 +17,15 @@ with stars from the same frame, and the rest are scaled to fill and centre-cropp
 
 | File | Frame N |
 |---|---:|
-| `01-discovery-one.jpg` | 4571 |
-| `02-orbital-station.jpg` | 821 |
-| `03-orion-shuttle.jpg` | 861 |
-| `04-orion-flight-deck.jpg` | 1081 |
-| `05-lunar-cockpit.jpg` | 2815 |
-| `06-monolith-excavation.jpg` | 4240 |
-| `07-hal-interface-bank.jpg` | 5201 |
-| `08-pod-cockpit.jpg` | 6701 |
-| `09-discovery-eva.jpg` | 6961 |
-| `10-ae35-display.jpg` | 7131 |
-| `11-hal-eye.jpg` | 7250 |
-| `12-hal-memory-room.jpg` | 10860 |
+| `01-discovery-one.webp` | 4571 |
+| `02-orbital-station.webp` | 821 |
+| `03-orion-shuttle.webp` | 861 |
+| `04-orion-flight-deck.webp` | 1081 |
+| `05-lunar-cockpit.webp` | 2815 |
+| `06-monolith-excavation.webp` | 4240 |
+| `07-hal-interface-bank.webp` | 5201 |
+| `08-pod-cockpit.webp` | 6701 |
+| `09-discovery-eva.webp` | 6961 |
+| `10-ae35-display.webp` | 7131 |
+| `11-hal-eye.webp` | 7250 |
+| `12-hal-memory-room.webp` | 10860 |

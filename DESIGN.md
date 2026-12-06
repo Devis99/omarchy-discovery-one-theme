@@ -51,10 +51,8 @@ do not turn every terminal line green.
 
 ## Wallpapers
 
-The installed wallpaper set lives alongside the theme in `backgrounds/`. It is
-narrowly curated to spacecraft, orbital stations, and the film's instrument
-screens. The generated vector studies and weaker interior/lifestyle frames were
-removed. One frame per scene, no faces in close-up, in film order after the ship
+The wallpaper set in `backgrounds/` is narrowly curated to spacecraft, orbital
+stations, and the film's instrument screens. One frame per scene, no faces in close-up, in film order after the ship
 itself. The stills belong to Turner Entertainment Co. and Warner Bros.; sources are in
 `backgrounds/SOURCES.md`.
 

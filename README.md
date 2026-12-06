@@ -53,3 +53,7 @@ All wallpapers are 3840x2160. The frames are from *2001: A Space Odyssey* (1968)
     <td><img src="backgrounds/12-hal-memory-room.webp" alt="hal memory room"><br><sub>12 HAL Memory Room</sub></td>
   </tr>
 </table>
+
+## License
+
+MIT License for the theme files; the frames from 2001: A Space Odyssey are not covered (see [LICENSE](LICENSE)).

@@ -1,59 +1,71 @@
-# Discovery One Omarchy Theme
+<h1 align="center">Discovery One</h1>
 
-An Omarchy theme based on *2001: A Space Odyssey*: graphite spacecraft panels, warm ivory text and the ship's instrument screens. Display blue frames every focused window and menu, and HAL's red is held back for alerts.
-
-## Preview
+<p align="center"><b>A quiet desktop from the ship in 2001: A Space Odyssey.</b><br>Graphite panels, warm ivory text, and the blue glow of the ship's own screens.</p>
 
 ![Discovery One Omarchy theme preview](preview.png)
 
-![Discovery One unlock screen](preview-unlock.png)
+The desktop rests on the teal-black of an unlit console. Display blue marks the window in use and runs into the cyan of the AE-35 wireframe along its border. HAL's red is kept for errors and alerts, so it still means something when it lights up.
+
+![Discovery One palette as a spacecraft instruction panel with twelve numbered keys](palette.png)
 
 ## Install
 
-```bash
-omarchy theme install https://github.com/Devis99/omarchy-discovery-one-theme
-```
+<pre><code>omarchy-theme-install https://github.com/Devis99/omarchy-discovery-one-theme</code></pre>
 
 ## What's Included
 
-- Core Omarchy colours, a display-screen window border (blue into AE-35 cyan) and a matching menu and launcher.
-- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava and cliamp, plus Yaru icons.
-- A Plymouth unlock logo and a 12-wallpaper set in `backgrounds/`.
-- Pairs with the [HAL 9000 cliamp visualizer](https://github.com/Devis99/cliamp-plugin-hal9000).
+- Core Omarchy colors with a display-screen window border, blue into cyan, and a matching menu and launcher.
+- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava, and cliamp.
+- Twelve 4K film frames in backgrounds/, one per scene.
+- The palette as a theme-specific Base24 scheme in discovery-one-base24.yaml.
 
 ## Palette
 
-Every colour is measured from the wallpapers: red from HAL's iris and its glow, blue from the display screens, cyan from the AE-35 wireframe, green, amber and orange from the pod's consoles, and magenta from the graph screens. Each sits at the peak saturation it reaches in the film, never past it, on a teal-black ground with warm ivory text.
+| Role | Color | Hex |
+| --- | --- | --- |
+| Ground | Panel graphite | #111d1f |
+| Raised surface | Raised panel | #1a292c |
+| Text | Hull ivory | #d6d1bf |
+| Quiet text | Instrument grey | #758789 |
+| Focus, blue | Display blue | #3d77f3 |
+| Cyan | AE-35 wireframe | #20d4b9 |
+| Green | Phosphor | #3acf89 |
+| Yellow | Readout amber | #e9c85e |
+| Orange, brown | Console lamp | #e58b59 |
+| Magenta | Graph magenta | #f867bf |
+| Red | HAL red | #fe1c40 |
 
-It is a quiet theme: display blue carries focus, red is kept for warnings alone so it keeps its authority, and the wallpapers provide most of the colour.
+Every accent is measured from the film: blue from the display screens, red from HAL's iris, green and amber from the pod's consoles. None goes past the strength it reaches on screen.
 
 ## Wallpapers
 
-All wallpapers are 3840x2160. The frames are from *2001: A Space Odyssey* (1968), which belongs to Turner Entertainment Co. and Warner Bros.; they're here for personal desktop theming in an unofficial fan theme. Frame numbers are in `backgrounds/SOURCES.md`.
-
 <table>
   <tr>
-    <td><img src="backgrounds/01-discovery-one.webp" alt="discovery one"><br><sub>01 Discovery One</sub></td>
-    <td><img src="backgrounds/02-orbital-station.webp" alt="orbital station"><br><sub>02 Orbital Station</sub></td>
-    <td><img src="backgrounds/03-orion-shuttle.webp" alt="orion shuttle"><br><sub>03 Orion Shuttle</sub></td>
+    <td><img src="backgrounds/01-discovery-one.webp" alt="The spacecraft Discovery One seen from behind its engines against the stars"><br><sub>01 Discovery One — The ship, engines first</sub></td>
+    <td><img src="backgrounds/02-orbital-station.webp" alt="A double-wheeled space station turning beside the Earth"><br><sub>02 Orbital Station — The double wheel above Earth</sub></td>
+    <td><img src="backgrounds/03-orion-shuttle.webp" alt="A slim white shuttle climbing through space"><br><sub>03 Orion Shuttle — The shuttle on its way up</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/04-orion-flight-deck.webp" alt="orion flight deck"><br><sub>04 Orion Flight Deck</sub></td>
-    <td><img src="backgrounds/05-lunar-cockpit.webp" alt="lunar cockpit"><br><sub>05 Lunar Cockpit</sub></td>
-    <td><img src="backgrounds/06-monolith-excavation.webp" alt="monolith excavation"><br><sub>06 Monolith Excavation</sub></td>
+    <td><img src="backgrounds/04-orion-flight-deck.webp" alt="A shuttle cockpit with lit screens and the station in the window"><br><sub>04 Orion Flight Deck — The station ahead, through the windshield</sub></td>
+    <td><img src="backgrounds/05-lunar-cockpit.webp" alt="Two pilots in a red-lit cockpit with the Moon in the window"><br><sub>05 Lunar Cockpit — Coming in to the Moon in red light</sub></td>
+    <td><img src="backgrounds/06-monolith-excavation.webp" alt="Astronauts walking down to a black monolith in a floodlit pit on the Moon"><br><sub>06 Monolith Excavation — Floodlights in the lunar pit</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/07-hal-interface-bank.webp" alt="hal interface bank"><br><sub>07 HAL Interface Bank</sub></td>
-    <td><img src="backgrounds/08-pod-cockpit.webp" alt="pod cockpit"><br><sub>08 Pod Cockpit</sub></td>
-    <td><img src="backgrounds/09-discovery-eva.webp" alt="discovery eva"><br><sub>09 Discovery Eva</sub></td>
+    <td><img src="backgrounds/07-hal-interface-bank.webp" alt="The HAL 9000 panel surrounded by coloured display screens"><br><sub>07 HAL Interface Bank — HAL between the ship's screens</sub></td>
+    <td><img src="backgrounds/08-pod-cockpit.webp" alt="An astronaut in a yellow suit at the controls of a pod"><br><sub>08 Pod Cockpit — Inside the pod</sub></td>
+    <td><img src="backgrounds/09-discovery-eva.webp" alt="An astronaut in a red suit floating below the ship's antenna dish"><br><sub>09 Discovery EVA — A walk out to the antenna</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/10-ae35-display.webp" alt="ae35 display"><br><sub>10 AE-35 Display</sub></td>
-    <td><img src="backgrounds/11-hal-eye.webp" alt="hal eye"><br><sub>11 HAL Eye</sub></td>
-    <td><img src="backgrounds/12-hal-memory-room.webp" alt="hal memory room"><br><sub>12 HAL Memory Room</sub></td>
+    <td><img src="backgrounds/10-ae35-display.webp" alt="A cyan and blue wireframe drawing of the AE-35 unit"><br><sub>10 AE-35 Display — The unit that was never broken</sub></td>
+    <td><img src="backgrounds/11-hal-eye.webp" alt="A close view of HAL's glowing red lens"><br><sub>11 HAL Eye — Looking back</sub></td>
+    <td><img src="backgrounds/12-hal-memory-room.webp" alt="An astronaut floating in HAL's red memory room"><br><sub>12 HAL Memory Room — Where the modules come out</sub></td>
   </tr>
 </table>
 
-## License
+## Credits
 
-MIT License for the theme files; the frames from 2001: A Space Odyssey are not covered (see [LICENSE](LICENSE)).
+This is a free fan project with no connection to the makers of the film. The frames are from *2001: A Space Odyssey* (1968), which belongs to Turner Entertainment Co. and Warner Bros.; frame numbers are in the sources file. The lettering on the palette card is Michroma and Jost.
+
+---
+
+<sub>Design notes: <a href="DESIGN.md">DESIGN.md</a> · Wallpaper sources: <a href="SOURCES.md">SOURCES.md</a> · MIT License for the theme files; the film frames are not covered (see <a href="LICENSE">LICENSE</a>)</sub>

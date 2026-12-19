@@ -18,10 +18,8 @@ bright_foreground = "#f5f2e7"
 
 # Focus is a display screen: blue into the AE-35 cyan, dark at both ends. Red is
 # reserved for alerts and errors only.
-active_border_color = "#3d77f3"
 hyprland_active_border = "rgb(111d1f) rgb(3d77f3) rgb(20d4b9) rgb(111d1f) 135deg"
 hyprland_inactive_border = "rgba(75878988)"
-active_tab_background = "#173a63"
 
 # Each family at the peak saturation it reaches in the wallpapers, never past it.
 red = "#fe1c40"

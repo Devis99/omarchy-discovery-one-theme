@@ -1,5 +1,7 @@
 <h1 align="center">Discovery One</h1>
 
+<p align="center"><a href="https://themes.omarchy.org/themes/discovery-one"><img src="https://themes.omarchy.org/badge-logo.svg" alt="Listed on Omarchy Theme Marketplace"></a></p>
+
 <p align="center"><b>A quiet desktop from the ship in 2001: A Space Odyssey.</b><br>Graphite panels, warm ivory text, and the blue glow of the ship's own screens.</p>
 
 ![Discovery One Omarchy theme preview](preview.png)

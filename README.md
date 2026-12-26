@@ -18,7 +18,7 @@ The desktop rests on the teal-black of an unlit console. Display blue marks the 
 
 - Core Omarchy colors with a display-screen window border, blue into cyan, and a matching menu and launcher.
 - App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava, and cliamp.
-- Twelve 4K film frames in backgrounds/, one per scene.
+- Fifteen 4K film frames in backgrounds/, one per scene.
 - The palette as a theme-specific Base24 scheme in discovery-one-base24.yaml.
 
 ## Palette
@@ -49,18 +49,23 @@ Every accent is measured from the film: blue from the display screens, red from 
   </tr>
   <tr>
     <td><img src="backgrounds/04-orion-flight-deck.webp" alt="A shuttle cockpit with lit screens and the station in the window"><br><sub>04 Orion Flight Deck — The station ahead, through the windshield</sub></td>
-    <td><img src="backgrounds/05-lunar-cockpit.webp" alt="Two pilots in a red-lit cockpit with the Moon in the window"><br><sub>05 Lunar Cockpit — Coming in to the Moon in red light</sub></td>
-    <td><img src="backgrounds/06-monolith-excavation.webp" alt="Astronauts walking down to a black monolith in a floodlit pit on the Moon"><br><sub>06 Monolith Excavation — Floodlights in the lunar pit</sub></td>
+    <td><img src="backgrounds/05-shuttle-corridor.webp" alt="A round doorway padded in mustard yellow at the end of a white shuttle galley"><br><sub>05 Shuttle Corridor — The padded door on the way to the Moon</sub></td>
+    <td><img src="backgrounds/06-lunar-cockpit.webp" alt="Two pilots in a red-lit cockpit with the Moon in the window"><br><sub>06 Lunar Cockpit — Coming in to the Moon in red light</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/07-hal-interface-bank.webp" alt="The HAL 9000 panel surrounded by coloured display screens"><br><sub>07 HAL Interface Bank — HAL between the ship's screens</sub></td>
-    <td><img src="backgrounds/08-pod-cockpit.webp" alt="An astronaut in a yellow suit at the controls of a pod"><br><sub>08 Pod Cockpit — Inside the pod</sub></td>
-    <td><img src="backgrounds/09-discovery-eva.webp" alt="An astronaut in a red suit floating below the ship's antenna dish"><br><sub>09 Discovery EVA — A walk out to the antenna</sub></td>
+    <td><img src="backgrounds/07-monolith-excavation.webp" alt="Astronauts walking down to a black monolith in a floodlit pit on the Moon"><br><sub>07 Monolith Excavation — Floodlights in the lunar pit</sub></td>
+    <td><img src="backgrounds/08-centrifuge.webp" alt="A lone astronaut among the sleeping pods in the ship's pale blue living quarters, seen from above"><br><sub>08 Centrifuge — Three crew asleep, one awake</sub></td>
+    <td><img src="backgrounds/09-hal-interface-bank.webp" alt="The HAL 9000 panel surrounded by coloured display screens"><br><sub>09 HAL Interface Bank — HAL between the ship's screens</sub></td>
   </tr>
   <tr>
-    <td><img src="backgrounds/10-ae35-display.webp" alt="A cyan and blue wireframe drawing of the AE-35 unit"><br><sub>10 AE-35 Display — The unit that was never broken</sub></td>
-    <td><img src="backgrounds/11-hal-eye.webp" alt="A close view of HAL's glowing red lens"><br><sub>11 HAL Eye — Looking back</sub></td>
-    <td><img src="backgrounds/12-hal-memory-room.webp" alt="An astronaut floating in HAL's red memory room"><br><sub>12 HAL Memory Room — Where the modules come out</sub></td>
+    <td><img src="backgrounds/10-chess-with-hal.webp" alt="An astronaut leaning over a glowing chessboard beside the HAL 9000 panel"><br><sub>10 Chess With HAL — HAL already knows how it ends</sub></td>
+    <td><img src="backgrounds/11-pod-cockpit.webp" alt="An astronaut in a yellow suit at the controls of a pod"><br><sub>11 Pod Cockpit — Inside the pod</sub></td>
+    <td><img src="backgrounds/12-discovery-eva.webp" alt="An astronaut in a red suit floating below the ship's antenna dish"><br><sub>12 Discovery EVA — A walk out to the antenna</sub></td>
+  </tr>
+  <tr>
+    <td><img src="backgrounds/13-ae35-display.webp" alt="A cyan and blue wireframe drawing of the AE-35 unit"><br><sub>13 AE-35 Display — The unit that was never broken</sub></td>
+    <td><img src="backgrounds/14-hal-eye.webp" alt="A close view of HAL's glowing red lens"><br><sub>14 HAL Eye — Looking back</sub></td>
+    <td><img src="backgrounds/15-hal-memory-room.webp" alt="An astronaut floating in HAL's red memory room"><br><sub>15 HAL Memory Room — Where the modules come out</sub></td>
   </tr>
 </table>
 
